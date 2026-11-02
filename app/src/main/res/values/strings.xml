@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FreeTune</string>
+    <string name="tagline">GUITAR &amp; BASS TUNER</string>
+
+    <string name="instrument_guitar">Guitar</string>
+    <string name="instrument_bass">Bass</string>
+
+    <string name="status_listening">●  LISTENING…</string>
+    <string name="status_in_tune">●  IN TUNE</string>
+    <string name="status_tune_up">●  TUNE UP</string>
+    <string name="status_tune_down">●  TUNE DOWN</string>
+
+    <string name="placeholder_frequency">—</string>
+    <string name="unit_hz">Hz</string>
+    <string name="placeholder_cents">Play a note to begin</string>
+    <string name="cents_format">%+.1f cents</string>
+
+    <string name="level_label">INPUT LEVEL</string>
+    <string name="level_format">%.1f dBFS</string>
+    <string name="level_placeholder">-100.0 dBFS</string>
+
+    <string name="hint_guitar">Standard guitar tuning  ·  E A D G B E</string>
+    <string name="hint_bass">Standard bass tuning  ·  E A D G</string>
+
+    <string name="closest_note">CLOSEST NOTE</string>
+    <string name="gauge_flat">FLAT</string>
+    <string name="gauge_sharp">SHARP</string>
+    <string name="gauge_no_note">—</string>
+
+    <string name="permission_title">Microphone access</string>
+    <string name="permission_message">FreeTune listens to your instrument to measure its pitch. Audio is analysed on this device only. Nothing is recorded or uploaded.</string>
+    <string name="permission_button">Allow microphone</string>
+    <string name="permission_blocked_message">Microphone access is blocked. Enable it in Settings to start tuning.</string>
+    <string name="permission_settings_button">Open settings</string>
+
+    <string name="microphone_error">Microphone unavailable</string>
+    <string name="try_again">Try again</string>
+    <string name="gauge_description_note">Closest note %1$s</string>
+    <string name="gauge_description_cents">Closest note %1$s, %2$.1f cents %3$s</string>
+    <string name="sharp">sharp</string>
+    <string name="flat">flat</string>
+</resources>
