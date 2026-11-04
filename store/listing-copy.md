@@ -50,7 +50,7 @@ Open the app, strum a string and tune up. That's it.
 - App category: **Music & Audio**
 - Tags: Music, Instruments
 - Contains ads: **No**
-- Contact email: _your email_ (public on the listing — use one you're happy to show)
+- Contact email: `vegachronos@gmail.com` (it is shown publicly on the listing)
 - Phone:**_skip_**
 
 ## Upload order in "App content / Assets"

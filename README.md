@@ -15,7 +15,7 @@ no audio is recorded, saved or uploaded.
 
 ## Build
 
-Requirements: JDK 17+, Android SDK with platform 35 and build-tools 35.
+Requirements: JDK 17+, Android SDK with platform 35 and build-tools 35. Minimum Android version: 7.0 (API 24).
 
 ```bash
 ./gradlew assembleDebug

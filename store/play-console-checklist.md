@@ -7,7 +7,7 @@ What's already done locally (in this repo):
 - ✅ `store/feature-graphic.png` (1024×500)
 - ✅ `store/phone-screenshots/` (2 shots, 1080×2400)
 - ✅ `store/listing-copy.md` (title / short / full description, all within limits)
-- ✅ `store/privacy-policy.html` (needs a public URL — see step 3)
+- ✅ `store/privacy-policy.html` (content final — needs hosting per step 3)
 
 ---
 
@@ -37,19 +37,23 @@ What's already done locally (in this repo):
 3. Type: **App** · Free or paid: **Free** ⚠️ once free, an app can never become paid
 4. Declarations: tick that it's a real app (no ad SDKs, no gambling/finance/health specialities)
 
-## 3. Host the privacy policy (10 min)
+## 3. Host the privacy policy on Google Sites (10 min)
 
-Play requires a public URL because the app requests a sensitive permission (microphone). Free way:
+Play requires a public URL because the app requests a sensitive permission (microphone). GitHub Pages was tried and rejected (public repo + developer email exposure concerns) — use Google Sites instead, under the **same Google account as the Play Console developer account**:
 
-1. Create a public GitHub repo (e.g. `freetune-pages`).
-2. First edit `privacy-policy.html`: replace `YOUR_EMAIL_ADDRESS` (2 places) with your real email.
-3. Upload the file, enable **GitHub Pages** on `main`, e.g. `https://USERNAME.github.io/freetune-pages/privacy-policy.html`
+1. Open https://sites.google.com/new → blank template.
+2. Rename the site "FreeTune Privacy Policy" (top-left).
+3. Page title `FreeTune — Privacy Policy`, smaller line "Last updated: 2 November 2026".
+4. **Insert → Text box** → paste the policy body from `store/privacy-policy.html` (bold the section headings; bullets render as lists; contact line: plain-text `vegachronos@gmail.com`).
+5. **Publish** → web-address slug (e.g. `freetune-privacy`) → final URL: `https://sites.google.com/view/freetune-privacy`
+6. Verify in an incognito window — must open fully without a sign-in prompt.
+7. ⚠️ Once live, never rename or delete the site (the Play form URL must stay valid forever); editing content is fine, same URL.
 
 ## 4. Store listing assets
 
 1. Grow → **Main store listing**: paste title, short description and full description from `store/listing-copy.md`
 2. Upload the icon, the feature graphic and the 2 phone screenshots (paths in that file)
-3. Set App category → **Music & Audio**; add a contact email (use the same email as the privacy policy)
+3. Set App category → **Music & Audio**; contact email: `vegachronos@gmail.com` (same as the privacy policy)
 
 ## 5. App content — policy questionnaires
 
@@ -90,7 +94,7 @@ Play requires a public URL because the app requests a sensitive permission (micr
 
 ## Updates later
 
-1. Bump `versionCode` (+1 every upload) and `versionName` in `app/build.gradle`
+1. Bump `semanticVersion` in `app/build.gradle` (e.g. `1.0.0` → `1.0.1`); `versionCode` is derived from it automatically (`MAJOR*1000000 + MINOR*1000 + PATCH`), so no manual bump needed
 2. `./gradlew bundleRelease` → upload the new bundle (signed automatically via `keystore.properties`)
 3. Text/screenshot-only listing changes don't need a new build; they update after a short review
 
