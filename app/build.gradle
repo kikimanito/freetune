@@ -1,5 +1,22 @@
 apply plugin: "com.android.application"
 
+// Semantic versioning (MAJOR.MINOR.PATCH). Bump this for every release; the
+// Play Store versionCode is derived from it so they never drift apart:
+//   MAJOR -> breaking changes        versionCode = MAJOR * 1000000
+//   MINOR -> new features                        + MINOR * 1000
+//   PATCH -> bugfixes                + PATCH
+def semanticVersion = "1.0.0"
+def semverParts = semanticVersion.tokenize(".")
+def versionMajor = semverParts[0].toInteger()
+def versionMinor = semverParts[1].toInteger()
+def versionPatch = semverParts[2].toInteger()
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file("keystore.properties")
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
 android {
     namespace "com.freetune.app"
     compileSdk 35
@@ -8,14 +25,26 @@ android {
         applicationId "com.freetune.app"
         minSdk 23
         targetSdk 35
-        versionCode 1
-        versionName "1.0"
+        versionCode versionMajor * 1000000 + versionMinor * 1000 + versionPatch
+        versionName semanticVersion
+    }
+
+    signingConfigs {
+        release {
+            if (keystorePropertiesFile.exists()) {
+                storeFile file(keystoreProperties["storeFile"])
+                storePassword keystoreProperties["storePassword"]
+                keyAlias keystoreProperties["keyAlias"]
+                keyPassword keystoreProperties["keyPassword"]
+            }
+        }
     }
 
     buildTypes {
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+            signingConfig keystorePropertiesFile.exists() ? signingConfigs.release : null
         }
     }
 

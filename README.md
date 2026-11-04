@@ -42,6 +42,27 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - `TunerGaugeView` and `LevelMeterView` draw the custom UI. The rest of the UI
   is plain Android framework views, so there are no runtime dependencies.
 
+## Versioning
+
+FreeTune uses semantic versioning (`MAJOR.MINOR.PATCH`). The single source of
+truth is `semanticVersion` in `app/build.gradle`:
+
+- `versionName` is the semantic version, and the same value is shown in a small
+  footer credit at the bottom of the screen (`v1.0.0 · Vega and Mizar`), read at
+  runtime from the package info so it always matches the installed build. The
+  developer name itself lives in `strings.xml`.
+- `versionCode` is derived so it always increases for every release that you
+  upload to Google Play:
+
+  ```
+  versionCode = MAJOR * 1000000 + MINOR * 1000 + PATCH
+  ```
+
+  For example `1.0.0` → `1000000`, and `1.0.0` followed by `1.0.1` → `1000001`.
+
+To release, bump `semanticVersion`, run `./gradlew assembleRelease` (or
+`bundleRelease` for the Play AAB), commit and tag (e.g. `v1.0.1`).
+
 ## Pitch detector check
 
 A standalone accuracy test is included. It does not need Android or JUnit:

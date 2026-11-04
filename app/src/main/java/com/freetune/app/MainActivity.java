@@ -47,6 +47,7 @@ public final class MainActivity extends Activity implements TunerEngine.Listener
     private TextView centsView;
     private TextView levelView;
     private TextView hintView;
+    private TextView versionView;
     private TextView guitarButton;
     private TextView bassButton;
     private TextView permissionTitle;
@@ -77,6 +78,7 @@ public final class MainActivity extends Activity implements TunerEngine.Listener
         restoreInstrument();
         applyInstrument();
         resetReadings();
+        showFooter();
 
         guitarButton.setOnClickListener(v -> chooseInstrument(Instrument.GUITAR));
         bassButton.setOnClickListener(v -> chooseInstrument(Instrument.BASS));
@@ -89,6 +91,7 @@ public final class MainActivity extends Activity implements TunerEngine.Listener
         centsView = findViewById(R.id.cents);
         levelView = findViewById(R.id.level);
         hintView = findViewById(R.id.hint);
+        versionView = findViewById(R.id.version);
         guitarButton = findViewById(R.id.instrument_guitar);
         bassButton = findViewById(R.id.instrument_bass);
         permissionTitle = findViewById(R.id.permission_title);
@@ -97,6 +100,17 @@ public final class MainActivity extends Activity implements TunerEngine.Listener
         permissionOverlay = findViewById(R.id.permission_overlay);
         gauge = findViewById(R.id.gauge);
         meter = findViewById(R.id.meter);
+    }
+
+    private void showFooter() {
+        try {
+            String versionName = getPackageManager()
+                    .getPackageInfo(getPackageName(), 0).versionName;
+            versionView.setText(getString(R.string.footer_credit, versionName,
+                    getString(R.string.developer_name)));
+        } catch (PackageManager.NameNotFoundException ignored) {
+            versionView.setVisibility(View.GONE);
+        }
     }
 
     private void restoreInstrument() {

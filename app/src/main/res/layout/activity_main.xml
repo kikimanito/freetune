@@ -212,6 +212,17 @@
             android:text="@string/hint_guitar"
             android:textColor="@color/text_muted"
             android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/version"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:fontFeatureSettings="tnum"
+            android:gravity="center"
+            android:letterSpacing="0.08"
+            android:textColor="@color/text_muted"
+            android:textSize="10sp" />
     </LinearLayout>
 
     <!-- Permission / error overlay -->

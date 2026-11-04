@@ -5,3 +5,5 @@ captures/
 .idea/
 *.iml
 .DS_Store
+*.keystore
+keystore.properties

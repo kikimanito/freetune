@@ -36,6 +36,8 @@
 
     <string name="microphone_error">Microphone unavailable</string>
     <string name="try_again">Try again</string>
+    <string name="developer_name">Vega and Mizar</string>
+    <string name="footer_credit">v%1$s · %2$s</string>
     <string name="gauge_description_note">Closest note %1$s</string>
     <string name="gauge_description_cents">Closest note %1$s, %2$.1f cents %3$s</string>
     <string name="sharp">sharp</string>
