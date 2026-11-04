@@ -5,7 +5,7 @@ apply plugin: "com.android.application"
 //   MAJOR -> breaking changes        versionCode = MAJOR * 1000000
 //   MINOR -> new features                        + MINOR * 1000
 //   PATCH -> bugfixes                + PATCH
-def semanticVersion = "1.0.0"
+def semanticVersion = "1.0.1"
 def semverParts = semanticVersion.tokenize(".")
 def versionMajor = semverParts[0].toInteger()
 def versionMinor = semverParts[1].toInteger()
