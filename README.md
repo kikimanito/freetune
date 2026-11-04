@@ -48,7 +48,7 @@ FreeTune uses semantic versioning (`MAJOR.MINOR.PATCH`). The single source of
 truth is `semanticVersion` in `app/build.gradle`:
 
 - `versionName` is the semantic version, and the same value is shown in a small
-  footer credit at the bottom of the screen (`v1.0.0 · Vega and Mizar`), read at
+  footer credit at the bottom of the screen (`v1.0.0 · Lyra and Mizar`), read at
   runtime from the package info so it always matches the installed build. The
   developer name itself lives in `strings.xml`.
 - `versionCode` is derived so it always increases for every release that you
