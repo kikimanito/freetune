@@ -1,0 +1,20 @@
+<p>FreeTune is a simple, accurate tuner for guitar and bass. No ads, no sign-in, nothing to buy — it works completely offline, and your audio never leaves your phone.</p>
+
+<p><b>CLEAR NEEDLE, GREEN ZONE</b></p>
+<p>FreeTune listens through your phone's microphone and shows exactly how far off your note is. The needle slides left when you're flat and right when you're sharp. Hit the green zone in the middle and you're in tune.</p>
+
+<p><b>MADE FOR GUITAR AND BASS</b></p>
+<p>Pick your instrument and FreeTune narrows its search to the range that matters:</p>
+<ul>
+<li>Guitar mode — 60–1500 Hz</li>
+<li>Bass mode — 25–600 Hz</li>
+</ul>
+
+<p><b>PRIVATE BY DESIGN</b></p>
+<ul>
+<li>Works fully offline — tune with airplane mode on</li>
+<li>Audio is analysed in memory while you're on the tuning screen. Nothing is ever recorded, stored or uploaded</li>
+<li>No ads, no in-app purchases, no accounts, no tracking</li>
+</ul>
+
+<p>Open the app, strum a string and tune up. That's it.</p>

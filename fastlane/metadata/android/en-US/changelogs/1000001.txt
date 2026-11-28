@@ -1,0 +1,1 @@
+Initial release of FreeTune: an offline guitar and bass tuner with on-device pitch detection.
